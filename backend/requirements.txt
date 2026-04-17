@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+pydantic
+pydantic-settings
+passlib[bcrypt]
+python-multipart
+python-dotenv
+argon2-cffi
+pandas
+pyarrow
